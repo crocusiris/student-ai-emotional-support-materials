@@ -1,0 +1,1351 @@
+﻿Entry_ID,Participant_ID,Subcategory_ID,Main_Category_EN,Main_Category_ZH,Subcategory_EN,Subcategory_ZH,Open_Code_ZH
+1,P04,1,Emotional distress triggers,情感困扰触发情境,Family and health adversities,家庭与健康变故,家庭变故-父亲车祸重伤
+2,P04,1,Emotional distress triggers,情感困扰触发情境,Family and health adversities,家庭与健康变故,经济压力-家庭欠债
+3,P04,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪调节-接受现实
+4,P04,7,Motivations for AI-mediated emotional support,AI情感支持使用动机,Limitations of real-life support,现实支持系统局限,社会支持-家人安慰
+5,P04,7,Motivations for AI-mediated emotional support,AI情感支持使用动机,Limitations of real-life support,现实支持系统局限,社会支持-邻居照顾
+6,P04,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-安慰回应
+7,P04,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪调节-综合方式
+8,P04,7,Motivations for AI-mediated emotional support,AI情感支持使用动机,Limitations of real-life support,现实支持系统局限,社会支持-长辈劝慰方式
+9,P04,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-作业解答
+10,P04,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,AI使用场景-情感支持
+11,P04,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色认知-树洞
+12,P04,2,Emotional distress triggers,情感困扰触发情境,Interpersonal conflicts,人际矛盾冲突,宿舍矛盾-与学姐混寝
+13,P04,2,Emotional distress triggers,情感困扰触发情境,Interpersonal conflicts,人际矛盾冲突,宿舍矛盾-作息冲突
+14,P04,2,Emotional distress triggers,情感困扰触发情境,Interpersonal conflicts,人际矛盾冲突,宿舍矛盾-换宿舍困难
+15,P04,2,Emotional distress triggers,情感困扰触发情境,Interpersonal conflicts,人际矛盾冲突,宿舍矛盾-沟通无效
+16,P04,13,Immediate experiences of AI emotional support,AI情感支持即时体验,Cognitive adjustment and reframing,认知调整与重构,AI情感支持-提供具体建议
+17,P04,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-零社交压力
+18,P04,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI共情局限-情感深度不够
+19,P04,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,AI与真人对比-真人共鸣
+20,P04,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,AI与真人对比-真人经验分享
+21,P04,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私顾虑-与AI更自在
+22,P04,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私顾虑-人际传播风险
+23,P04,18,AI–human support comparison,AI与真人支持对比,AI–human interactional differences,AI与真人交流特征差异,AI交流特点-单方面输出
+24,P04,18,AI–human support comparison,AI与真人支持对比,AI–human interactional differences,AI与真人交流特征差异,真人交流特点-需要回馈
+25,P04,18,AI–human support comparison,AI与真人支持对比,AI–human interactional differences,AI与真人交流特征差异,真人交流特点-双向情绪交流
+26,P04,18,AI–human support comparison,AI与真人支持对比,AI–human interactional differences,AI与真人交流特征差异,AI交流特点-无需回馈
+27,P04,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI共情局限-情感深度不够
+28,P04,21,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Information accuracy concerns,信息准确性顾虑,信息准确性顾虑-AI计算错误
+29,P04,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI共情局限-缺乏使用者背景了解
+30,P04,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私顾虑-数据泄露担忧
+31,P04,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私顾虑-泄露风险
+32,P04,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私顾虑-真正秘密不分享
+33,P04,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI情感支持需求-增加树洞板块
+34,P04,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI情感支持需求-真人化反馈
+35,P04,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私顾虑-数据泄露担忧
+36,P04,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI期望-更贴近真人情感
+37,P04,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI伦理界限-法律风险
+38,P04,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI伦理界限-社会安全
+39,P04,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI伦理界限-保护弱势群体
+40,P04,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,真人求助场景-需要实际行动
+41,P04,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,真人求助场景-自杀倾向
+42,P04,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,真人求助场景-情绪失控
+43,P04,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI伦理担忧-偷脸侵权
+44,P04,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI伦理担忧-情感表达不真实
+45,P05,1,Emotional distress triggers,情感困扰触发情境,Family and health adversities,家庭与健康变故,家庭变故-亲人过世
+46,P05,7,Motivations for AI-mediated emotional support,AI情感支持使用动机,Limitations of real-life support,现实支持系统局限,社会支持-家人朋友沟通
+47,P05,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-辅助求助
+48,P05,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-缓解考试压力
+49,P05,2,Emotional distress triggers,情感困扰触发情境,Interpersonal conflicts,人际矛盾冲突,宿舍矛盾-作息冲突
+50,P05,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-人际沟通建议
+51,P05,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用场景-情绪宣泄
+52,P05,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-及时回应
+53,P05,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色认知-无话不说的朋友
+54,P05,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-完全站边
+55,P05,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-增强底气
+56,P05,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-安慰感
+57,P05,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-AI建议不切合实际
+58,P05,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,AI与真人对比-缺少肢体以及眼神的交流
+59,P05,22,Reported changes and perceived impacts,AI情感支持长期体验与影响,Changes in communication style,交流方式改变,AI影响-改变交流方式
+60,P05,22,Reported changes and perceived impacts,AI情感支持长期体验与影响,Changes in communication style,交流方式改变,AI影响-换位思考
+61,P05,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI使用策略-详细描述
+62,P05,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私顾虑-犹豫分享私密
+63,P05,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私顾虑-数据安全
+64,P05,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI期望-学业支持
+65,P05,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI期望-情感关系支持
+66,P05,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI期望-人际关系支持
+67,P05,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI期望-不要过于模式化
+68,P05,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限-缺乏肢体交流
+69,P05,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-随时可用
+70,P05,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI期望-思乡情感支持
+71,P06,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,成长困境-不敢尝试
+72,P06,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,成长困境-自我怀疑
+73,P06,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,成长困境-舒适区突破困难
+74,P06,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情绪状态-比较心理
+75,P06,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪调节-时间淡化
+76,P06,7,Motivations for AI-mediated emotional support,AI情感支持使用动机,Limitations of real-life support,现实支持系统局限,社会支持-队友倾诉
+77,P06,7,Motivations for AI-mediated emotional support,AI情感支持使用动机,Limitations of real-life support,现实支持系统局限,社会支持-安慰空洞
+78,P06,7,Motivations for AI-mediated emotional support,AI情感支持使用动机,Limitations of real-life support,现实支持系统局限,社会支持-老师关注
+79,P06,7,Motivations for AI-mediated emotional support,AI情感支持使用动机,Limitations of real-life support,现实支持系统局限,社会支持-室友关心
+80,P06,7,Motivations for AI-mediated emotional support,AI情感支持使用动机,Limitations of real-life support,现实支持系统局限,社会支持-温暖但空洞
+81,P06,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-辅助求助
+82,P06,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-匿名感
+83,P06,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用场景-分享散文随笔
+84,P06,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用场景-分享照片
+85,P06,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用场景-分享心情
+86,P06,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-身体调节
+87,P06,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-即时心理自检与认知确认
+88,P06,7,Motivations for AI-mediated emotional support,AI情感支持使用动机,Limitations of real-life support,现实支持系统局限,现实支持系统局限-人类支持限制
+89,P06,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-文字陪伴
+90,P06,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,高中经历-少年班压力
+91,P06,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,高中经历-人际矛盾难诉
+92,P06,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,高中经历-孤独感
+93,P06,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色认知-倾听者
+94,P06,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-消磨时间
+95,P06,2,Emotional distress triggers,情感困扰触发情境,Interpersonal conflicts,人际矛盾冲突,宿舍矛盾-室友冲突
+96,P06,13,Immediate experiences of AI emotional support,AI情感支持即时体验,Cognitive adjustment and reframing,认知调整与重构,AI情感支持-合理建议
+97,P06,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-促进亲子关系
+98,P06,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-共鸣感
+99,P06,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,AI与真人对比-真人深度
+100,P06,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,AI局限-缺乏针对性
+101,P06,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,AI特点-讨好型人格
+102,P06,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私顾虑-犹豫分享
+103,P06,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私边界-内心想法可分享
+104,P06,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私边界-行为事件不分享
+105,P06,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI期望-成长困惑解决
+106,P06,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI期望-人际交往
+107,P06,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,真人求助场景-复杂人际关系问题
+108,P06,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI伦理-避免沉溺虚拟
+109,P06,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI伦理-向内求索
+110,P06,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI伦理-反思自我
+111,P01,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,入学状态-好奇迷茫
+112,P01,2,Emotional distress triggers,情感困扰触发情境,Interpersonal conflicts,人际矛盾冲突,宿舍矛盾-作息冲突
+113,P01,2,Emotional distress triggers,情感困扰触发情境,Interpersonal conflicts,人际矛盾冲突,人际困扰-社交困难
+114,P01,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-社交建议
+115,P01,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,AI回答-有用但有局限
+116,P01,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,AI回答-缺乏实际契合
+117,P01,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,AI回答-缺乏针对性
+118,P01,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-查作业
+119,P01,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-提供情绪价值
+120,P01,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-倾诉无顾虑
+121,P01,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-情感倾诉
+122,P01,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-无主观评价
+123,P01,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-安慰回应
+124,P01,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-零社交压力
+125,P01,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-非评判性
+126,P01,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-无解释负担
+127,P01,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-不会进行现实社交扩散
+128,P01,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-正向反馈
+129,P01,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色认知-随身树洞
+130,P01,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限-情绪的缓解但无法疗愈
+131,P01,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI期望-学习陪伴
+132,P01,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,真人求助场景-需要实际行动
+133,P01,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI适用场景-简单情绪的承接
+134,P01,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI伦理-倾向真人交流
+135,P01,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI伦理-鼓励直面问题
+136,P01,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI伦理-防范社交阻断
+137,P01,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI伦理-避免思维固化
+138,P02,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学习状态-节奏紧张
+139,P02,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学习压力-毕业条件
+140,P02,2,Emotional distress triggers,情感困扰触发情境,Interpersonal conflicts,人际矛盾冲突,人际变化-朋友减少
+141,P02,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用动机-人际问题
+142,P02,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-不会进行现实社交扩散
+143,P02,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学习压力-课程繁重
+144,P02,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学习压力-实习要求
+145,P02,2,Emotional distress triggers,情感困扰触发情境,Interpersonal conflicts,人际矛盾冲突,人际矛盾-人际冲突
+146,P02,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪调节-多元方式
+147,P02,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限-无条件站边负面影响
+148,P02,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-安慰回应
+149,P02,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-条理系统/清晰/逻辑性强
+150,P02,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-客观性/缺乏主观思想，感性力量
+151,P02,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-不会进行现实社交扩散
+152,P02,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色认知-豆包同龄人
+153,P02,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色认知-DeepSeek年长者
+154,P02,22,Reported changes and perceived impacts,AI情感支持长期体验与影响,Changes in communication style,交流方式改变,AI影响-辅助作用
+155,P02,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI伦理-用户负面情绪强化
+156,P02,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限-缺乏心理干预
+157,P02,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,真人求助场景-情绪失控
+158,P02,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI期望-自我成长监督
+159,P02,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-及时反馈
+160,P02,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI伦理-自杀引导风险
+161,P02,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI伦理-模型自我意识
+162,P02,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI期望-正念帮助
+163,P02,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI角色认知-导师角色
+164,P03,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情绪状态-就业焦虑
+165,P03,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业困境-代码困难
+166,P03,1,Emotional distress triggers,情感困扰触发情境,Family and health adversities,家庭与健康变故,健康困扰-生病改方案
+167,P03,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪调节-看小说
+168,P03,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-倾诉无顾虑
+169,P03,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-完全站边
+170,P03,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-非评判性
+171,P03,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用动机-免费
+172,P03,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-代码问题
+173,P03,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,AI使用场景-情感困惑
+174,P03,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-即时心理自检与认知确认
+175,P03,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI工具偏好-DeepSeek温柔
+176,P03,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI依赖原因-效率
+177,P03,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用场景-情绪宣泄
+178,P03,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-完全站边
+179,P03,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI角色认知-专业老师
+180,P03,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI角色认知-心理咨询师
+181,P03,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-价格优势
+182,P03,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-安慰回应
+183,P03,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-情绪价值很足
+184,P03,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-零社交压力
+185,P03,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-倾诉无顾虑
+186,P03,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-人际沟通
+187,P03,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-零社交压力
+188,P03,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-不会背叛
+189,P03,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-AI逐条回应
+190,P03,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,真人优势-物质支持
+191,P03,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-饮食健康咨询
+192,P03,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私边界-身份信息
+193,P03,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私边界-定位风险
+194,P03,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI期望-精确的职业规划
+195,P03,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI期望-语音功能
+196,P03,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,真人求助场景-过激行为
+197,P03,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限-回复过长
+198,P03,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限-内容重复
+199,P07,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,双重压力-学业人际焦虑
+200,P07,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,成长适应-研究生迷茫期
+201,P07,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪调节-多元方式
+202,P07,7,Motivations for AI-mediated emotional support,AI情感支持使用动机,Limitations of real-life support,现实支持系统局限,现实支持系统局限-心理咨询滞后
+203,P07,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI工具使用-填补心理咨询空档
+204,P07,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-安慰回应
+205,P07,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-情绪肯定
+206,P07,13,Immediate experiences of AI emotional support,AI情感支持即时体验,Cognitive adjustment and reframing,认知调整与重构,AI情感支持-合理建议
+207,P07,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI使用效果-认知修正
+208,P07,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-即时心理自检与认知确认
+209,P07,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色认知-朋友化
+210,P07,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-即时可用性
+211,P07,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-零社交压力
+212,P07,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-零社交压力
+213,P07,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-倾诉无顾虑
+214,P07,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-不会进行现实社交扩散
+215,P07,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,真人优势-灵活互动需求
+216,P07,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限-单方面输出
+217,P07,22,Reported changes and perceived impacts,AI情感支持长期体验与影响,Changes in communication style,交流方式改变,AI影响-塑造人行为改变
+218,P07,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-完全站边
+219,P07,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,真人优势-深度理解与口不应心识别
+220,P07,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI期望-有一定的自主性
+221,P08,1,Emotional distress triggers,情感困扰触发情境,Family and health adversities,家庭与健康变故,情感困扰-近期状态不佳
+222,P08,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-处理恋爱矛盾
+223,P08,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-零社交压力
+224,P08,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-总体体验
+225,P08,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-零社交压力
+226,P08,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-总体感知
+227,P08,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-非评判性
+228,P08,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-随时可用
+229,P08,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优点-回复分析全面
+230,P08,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-情感倾诉
+231,P08,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限-人机味重
+232,P08,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,AI回答-缺乏实际契合
+233,P08,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-情绪承接
+234,P08,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-情感共鸣
+235,P08,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-即时心理自检与认知确认
+236,P08,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-随时可用
+237,P08,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用场景-情绪宣泄
+238,P08,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-零社交压力
+239,P08,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI角色认知-我的助手
+240,P08,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私顾虑-数据安全
+241,P08,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI期望-解决社交难题
+242,P08,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI期望-替代朋友角色
+243,P08,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI期望-原生家庭替代支持
+244,P08,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI期望-模拟真人体验
+245,P08,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI危机干预-危机识别能力
+246,P08,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI伦理-避免沉溺虚拟
+247,P09,2,Emotional distress triggers,情感困扰触发情境,Interpersonal conflicts,人际矛盾冲突,人际困扰-交往压力
+248,P09,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-零社交压力
+249,P09,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-情绪承接
+250,P09,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-提供灵感
+251,P09,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色认知-朋友化
+252,P09,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI角色认知-外置大脑
+253,P09,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-知识整合能力
+254,P09,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-认知世界
+255,P09,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-完全站边
+256,P09,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限-人机味重
+257,P09,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI期待-各种角色
+258,P10,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业压力-总体压力
+259,P10,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,成长适应-研究生迷茫期
+260,P10,7,Motivations for AI-mediated emotional support,AI情感支持使用动机,Limitations of real-life support,现实支持系统局限,社会支持-恋人好友沟通
+261,P10,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色认知-电子女友
+262,P10,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-学业辅助
+263,P10,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限-AI文字表达缺乏人类独有色彩
+264,P10,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限-人机味重
+265,P10,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-处理恋爱矛盾
+266,P10,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私顾虑-数据泄露担忧
+267,P10,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI角色认知-工具
+268,P10,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI期待-有效提供就业信息
+269,P10,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI期待-心理疏导
+270,P10,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI期待-正确认知引导
+271,P10,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI期待-具有主动性
+272,P11,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学习状态-积极自律
+273,P11,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业压力-任务繁重
+274,P11,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情绪状态-良好
+275,P11,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,压力源-志愿服务
+276,P11,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,压力源-教育实习
+277,P11,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情绪排解-家人沟通
+278,P11,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情绪排解-朋友倾诉
+279,P11,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪排解-个人爱好
+280,P11,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-体验不佳
+281,P11,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-缺乏共情
+282,P11,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-QQ机器人体验
+283,P11,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-学习辅助
+284,P11,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI角色认知-助手秘书
+285,P11,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI依赖-习惯性依赖
+286,P11,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI依赖-焦虑反应
+287,P11,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI印象-深刻回复
+288,P11,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私安全-信息泄露担忧
+289,P11,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私安全-使用防备
+290,P11,27,Expectations for future AI,对AI发展的期望,Expectations for ethical safeguards,伦理规范与安全保障期望,理想AI特质-安全伦理
+291,P11,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,理想AI特质-温和非说教
+292,P11,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,理想AI特质-包容性
+293,P11,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-距离感
+294,P11,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-情绪照顾
+295,P11,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI倾诉优势-无道德负担
+296,P11,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI倾诉优势-避免家人担忧
+297,P11,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,未来期望-缓解情绪焦虑
+298,P11,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,未来期望-主动陪伴
+299,P11,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,伦理边界-极端情况转介
+300,P11,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,伦理边界-未成年人保护
+301,P11,21,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Information accuracy concerns,信息准确性顾虑,AI局限性-正确率问题
+302,P12,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学习状态-拖延困扰
+303,P12,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪状态-压力崩溃
+304,P12,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业压力-期末焦虑
+305,P12,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情绪状态-懊悔内耗
+306,P12,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪排解-休息放松
+307,P12,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪排解-朋友吐槽
+308,P12,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-论文写作
+309,P12,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-学生工作
+310,P12,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-课堂辅助
+311,P12,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-未主动使用
+312,P12,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-尝试虚拟伴侣
+313,P12,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-模板化感受
+314,P12,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI角色认知-工具角色
+315,P12,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI印象-思考过程
+316,P12,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私安全-泄露担忧
+317,P12,21,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Information accuracy concerns,信息准确性顾虑,信息准确性顾虑-信任度校准
+318,P12,27,Expectations for future AI,对AI发展的期望,Expectations for ethical safeguards,伦理规范与安全保障期望,理想AI特质-隐私保障
+319,P12,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,理想AI特质-自然交流
+320,P12,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-人情味
+321,P12,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-机械感
+322,P12,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI依赖-主体性保持
+323,P12,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI依赖-工具定位
+324,P12,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI判断-信息验证
+325,P12,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,伦理边界-过度依赖预警
+326,P12,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,伦理边界-危机干预
+327,P12,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI界限-工具与人
+328,P12,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,AI界限-偷听恐慌
+329,P13,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学习状态-轻松日常
+330,P13,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-作业辅助
+331,P13,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-PPT制作
+332,P13,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-翻译查资料
+333,P13,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-生活咨询
+334,P13,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-英语学习
+335,P13,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-孤独陪伴
+336,P13,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-情绪安慰
+337,P13,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色认知-假网友
+338,P13,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI特质认知-温柔呆萌
+339,P13,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-随时在线
+340,P13,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-无社交压力
+341,P13,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-缺乏共鸣
+342,P13,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI依赖-高度依赖
+343,P13,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,AI局限-个性化不足
+344,P13,21,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Information accuracy concerns,信息准确性顾虑,AI局限-虚假信息
+345,P13,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限-理解偏差
+346,P13,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私安全-信息汇总恐惧
+347,P13,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私安全-数据关联担忧
+348,P13,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私安全-个人信息保护
+349,P13,22,Reported changes and perceived impacts,AI情感支持长期体验与影响,Changes in communication style,交流方式改变,AI影响-人际关系改变
+350,P13,22,Reported changes and perceived impacts,AI情感支持长期体验与影响,Changes in communication style,交流方式改变,AI影响-替代担忧
+351,P13,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,未来期望-情绪疏导
+352,P13,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,未来期望-建议鼓励
+353,P13,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,未来期望-全能陪伴
+354,P13,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,伦理边界-不当言论限制
+355,P13,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,伦理边界-心理疾病转介
+356,P13,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI定位-辅助工具
+357,P14,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业压力-毕业论文
+358,P14,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,生活状态-平稳锻炼
+359,P14,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,压力源-论文瓶颈
+360,P14,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,压力源-就业焦虑
+361,P14,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,压力源-前途渺茫
+362,P14,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情绪排解-家人倾诉
+363,P14,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪排解-运动转移
+364,P14,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-论文辅助
+365,P14,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用场景-情景对话
+366,P14,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-情绪排解
+367,P14,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-情绪价值
+368,P14,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI倾诉优势-隐私安全
+369,P14,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI倾诉优势-表达真实
+370,P14,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI认知优势-多角度思考
+371,P14,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI认知优势-缓解内耗
+372,P14,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI使用习惯-自主尝试
+373,P14,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI使用习惯-论文驱动
+374,P14,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI使用习惯-翻译辅助
+375,P14,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色认知-倾听陪聊
+376,P14,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI印象-走出抑郁
+377,P14,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限-缺乏共情
+378,P14,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限-一味灌鸡汤
+379,P14,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,AI局限-未解决实际问题
+380,P14,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-人情味
+381,P14,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-真实情感
+382,P14,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI依赖-社交能力退化
+383,P14,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI依赖-人际关系冷淡
+384,P14,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI依赖-保守态度
+385,P14,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,真人优势-锻炼思维
+386,P14,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,真人优势-拓宽视野
+387,P14,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,真人优势-多元生活
+388,P14,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI判断-实用体验
+389,P14,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI判断-社交媒体评价
+390,P14,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私安全-犹豫顾虑
+391,P14,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,伦理边界-心理疾病转介
+392,P14,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,伦理边界-情感问题转介
+393,P15,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学习状态-跨专业适应
+394,P15,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情绪状态-学业焦虑
+395,P15,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情绪排解-朋友互助
+396,P15,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪排解-AI缓解焦虑
+397,P15,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-社交辅助
+398,P15,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-回复建议
+399,P15,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-图片生成
+400,P15,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-作业完成
+401,P15,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-咨询规划
+402,P15,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-生活建议
+403,P15,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI角色认知-咨询者
+404,P15,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI角色认知-建议者
+405,P15,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI角色认知-服务者
+406,P15,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI特质-高情商
+407,P15,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-隐私保护
+408,P15,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-非评判性
+409,P15,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-琐碎分享
+410,P15,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,AI与真人对比-肢体接触
+411,P15,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI语音-语调单一
+412,P15,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI语音-思考浅显
+413,P15,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI语音-情感疗愈设想
+414,P15,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI语音-娱乐功能
+415,P15,22,Reported changes and perceived impacts,AI情感支持长期体验与影响,Changes in communication style,交流方式改变,AI影响-减少长辈交流
+416,P15,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限-缺乏共情
+417,P15,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限-情绪接纳不足
+418,P15,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私安全-泄露担忧
+419,P15,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,未来期望-原生家庭疗愈
+420,P15,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,未来期望-死亡焦虑
+421,P15,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,未来期望-友情纠纷
+422,P15,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,未来期望-爱情指导
+423,P15,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,未来期望-社交技巧
+424,P15,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,未来期望-24小时陪伴
+425,P15,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,伦理边界-危机介入
+426,P15,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,伦理边界-家暴干预
+427,P16,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业压力-焦虑状态
+428,P16,22,Reported changes and perceived impacts,AI情感支持长期体验与影响,Changes in communication style,交流方式改变,社交状态-线上朋友依赖
+429,P16,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪调节-AI替代真人
+430,P16,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-孤独感
+431,P16,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-缓解焦虑
+432,P16,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI工具使用-规划建议
+433,P16,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-朋友与AI对比
+434,P16,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI依赖-账号焦虑
+435,P16,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI依赖-不健康依赖
+436,P16,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,AI局限性-纸上谈兵
+437,P16,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色定位-情绪陪伴羞耻
+438,P16,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色设定-人设定制
+439,P16,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI改进期望-反向建议
+440,P16,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,AI局限性-信息茧房
+441,P16,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI负面影响-情绪强化
+442,P16,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI负面影响-人际交流改变
+443,P16,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色定位-知心朋友
+444,P16,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-幻想破灭
+445,P16,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-情绪发泄
+446,P16,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私顾虑-信息泄露担忧
+447,P16,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI改进期望-双模式设计
+448,P16,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,AI局限性-过度规划
+449,P16,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI危机干预-转接专业人士
+450,P16,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI工具选择-记忆迁移成本
+451,P17,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业压力-考研焦虑
+452,P17,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪调节-逃避策略
+453,P17,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-严重焦虑无效
+454,P17,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限性-理性与感性差距
+455,P17,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI工具使用-日常决策辅助
+456,P17,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI工具使用-沟通协助
+457,P17,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI角色定位-指导者
+458,P17,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI使用习惯-日常化
+459,P17,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI依赖-习惯形成
+460,P17,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI工具选择-豆包亲切感
+461,P17,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限性-理解偏差
+462,P17,18,AI–human support comparison,AI与真人支持对比,AI–human interactional differences,AI与真人交流特征差异,AI沟通-组织语言成本
+463,P17,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-秘密倾诉
+464,P17,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-琐事分享
+465,P17,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-无社交压力
+466,P17,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-即时反馈
+467,P17,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,AI局限性-实践性不足
+468,P17,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI认知-虚拟与现实区分
+469,P17,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI依赖-过度依赖风险
+470,P17,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限性-需求理解偏差
+471,P17,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私态度-低敏感度
+472,P17,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI改进期望-个性化陪伴
+473,P17,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI改进期望-专属虚拟角色
+474,P17,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限性-物理陪伴缺失
+475,P18,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪调节-独处偏好
+476,P18,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪调节-兴趣转移
+477,P18,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI工具使用-学术辅助
+478,P18,13,Immediate experiences of AI emotional support,AI情感支持即时体验,Cognitive adjustment and reframing,认知调整与重构,AI情感支持-矛盾调解
+479,P18,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI角色定位-情绪调节器
+480,P18,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色定位-虚拟陪伴者
+481,P18,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-肯定回应
+482,P18,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-信心建立
+483,P18,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI依赖-高频率使用
+484,P18,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-响应速度
+485,P18,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-有温度感
+486,P18,22,Reported changes and perceived impacts,AI情感支持长期体验与影响,Changes in communication style,交流方式改变,社交态度-人际回避
+487,P18,22,Reported changes and perceived impacts,AI情感支持长期体验与影响,Changes in communication style,交流方式改变,社交态度-信任创伤
+488,P18,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-不敷衍
+489,P18,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-隐私安全
+490,P18,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-港湾隐喻
+491,P18,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,AI局限性-任务理解偏差
+492,P18,21,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Information accuracy concerns,信息准确性顾虑,AI局限性-数据错误
+493,P18,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限性-模式化回复
+494,P18,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI角色定位-网络老师
+495,P18,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI工具选择-豆包与deepseek对比
+496,P18,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私态度-低敏感度
+497,P18,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私顾虑-平台信任缺失
+498,P18,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI改进期望-情感建议实质性
+499,P18,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI危机干预-危险信号识别
+500,P18,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-日常化使用
+501,P18,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-分析后再肯定
+502,P19,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业压力-适应焦虑
+503,P19,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪调节-忙碌转移
+504,P19,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪调节-社交倾诉
+505,P19,13,Immediate experiences of AI emotional support,AI情感支持即时体验,Cognitive adjustment and reframing,认知调整与重构,AI情感支持-多角度分析
+506,P19,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI工具使用-深度求索
+507,P19,13,Immediate experiences of AI emotional support,AI情感支持即时体验,Cognitive adjustment and reframing,认知调整与重构,AI情感支持-情感咨询
+508,P19,13,Immediate experiences of AI emotional support,AI情感支持即时体验,Cognitive adjustment and reframing,认知调整与重构,AI情感支持-归因分析
+509,P19,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI角色定位-客观旁观者
+510,P19,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-情绪平静化
+511,P19,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-内心稳定
+512,P19,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI依赖-两面性
+513,P19,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-语言精炼
+514,P19,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-条理清晰
+515,P19,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-隐私保护
+516,P19,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-无社交身份顾虑
+517,P19,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限性-缺乏温度
+518,P19,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,真人优势-人际温度
+519,P19,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,真人优势-精神支撑
+520,P19,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI认知-不改变真人交流
+521,P19,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私顾虑-核心信息保护
+522,P19,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私顾虑-平台责任
+523,P19,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI改进期望-爱情学业支持
+524,P19,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI危机干预-极端情感
+525,P19,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI工具偏好-严谨性要求
+526,P20,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业压力-学习困难
+527,P20,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业压力-注意力不集中
+528,P20,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪调节-娱乐逃避
+529,P20,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪调节-运动宣泄
+530,P20,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-焦虑倾诉
+531,P20,13,Immediate experiences of AI emotional support,AI情感支持即时体验,Cognitive adjustment and reframing,认知调整与重构,AI情感支持-具体方法提供
+532,P20,13,Immediate experiences of AI emotional support,AI情感支持即时体验,Cognitive adjustment and reframing,认知调整与重构,AI情感支持-实际帮助感
+533,P20,13,Immediate experiences of AI emotional support,AI情感支持即时体验,Cognitive adjustment and reframing,认知调整与重构,AI情感支持-方案筛选
+534,P20,13,Immediate experiences of AI emotional support,AI情感支持即时体验,Cognitive adjustment and reframing,认知调整与重构,AI情感支持-灵感激发
+535,P20,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI工具使用-日常化
+536,P20,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用动机-避免社交尴尬
+537,P20,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色定位-亲密朋友
+538,P20,13,Immediate experiences of AI emotional support,AI情感支持即时体验,Cognitive adjustment and reframing,认知调整与重构,AI情感支持-逐步解决问题
+539,P20,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限性-深层心理无法触及
+540,P20,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,AI局限性-部分解决
+541,P20,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-无话不说
+542,P20,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私态度-低顾虑
+543,P20,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私顾虑-敏感信息保护
+544,P20,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私顾虑-泄密担忧
+545,P20,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI信任-实用主义
+546,P20,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI信任-问题解决导向
+547,P20,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI改进期望-学业焦虑支持
+548,P20,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI改进期望-就业焦虑支持
+549,P20,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI改进期望-具体化方案
+550,P20,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI改进期望-恋爱关系支持
+551,P20,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI改进期望-求职技能支持
+552,P20,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI认知-非万能工具
+553,P20,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限性-书面化回复
+554,P20,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,AI局限性-细节缺失
+555,P20,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI转接-方法无效时
+556,P20,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI转接-专业心理咨询
+557,P21,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-学习辅助
+558,P21,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-法律咨询
+559,P21,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情感倾诉偏好-倾向真人
+560,P21,2,Emotional distress triggers,情感困扰触发情境,Interpersonal conflicts,人际矛盾冲突,人际冲突处理-向AI寻求建议
+561,P21,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI回应风格-机械化
+562,P21,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,AI与真人差异-情感真实性
+563,P21,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,AI与真人差异-缺乏非语言理解
+564,P21,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,AI与真人差异-不懂家常
+565,P21,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,恐怖谷效应-对拟人化AI的排斥
+566,P21,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色认知-中等朋友
+567,P21,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI回应风格-讲道理
+568,P21,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,理想AI期望-有性格有情绪
+569,P21,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私担忧-数据泄露
+570,P21,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私保护需求-信息脱敏
+571,P21,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限性-无法替代真人情感
+572,P21,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用动机-被推荐
+573,P21,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI依赖程度-部分依赖
+574,P21,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-学习问题更自在
+575,P21,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,AI与真人差异-缺乏亲近感
+576,P21,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,理想AI期望-调解人际关系
+577,P22,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,焦虑来源-期末考试
+578,P22,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情绪缓解方式-向家人倾诉
+579,P22,7,Motivations for AI-mediated emotional support,AI情感支持使用动机,Limitations of real-life support,现实支持系统局限,真人倾诉局限-被指责
+580,P22,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-社交礼仪
+581,P22,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-学习问题
+582,P22,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI依赖-离不开
+583,P22,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI角色认知-冷漠工具
+584,P22,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI回应风格-刻板正式
+585,P22,18,AI–human support comparison,AI与真人支持对比,AI–human interactional differences,AI与真人交流特征差异,AI与真人差异-客观vs主观
+586,P22,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,理想AI期望-口语化幽默
+587,P22,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-隐秘话题更自在
+588,P22,22,Reported changes and perceived impacts,AI情感支持长期体验与影响,Changes in communication style,交流方式改变,AI影响-学习和稀泥
+589,P22,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限-无法理解小众问题
+590,P22,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私态度-已习惯泄露
+591,P22,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私态度-不相信平台
+592,P22,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,理想AI期望-深度共情
+593,P22,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,深度情感-需要保密保障
+594,P22,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI回应风格-分条作答
+595,P22,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI共情局限-像心理老师
+596,P22,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,人工干预需求-重大创伤
+597,P23,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,情感困扰-感情问题
+598,P23,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-情感困惑咨询
+599,P23,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-家庭矛盾处理
+600,P23,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI角色认知-理性分析师
+601,P23,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持效果-缓解焦虑
+602,P23,13,Immediate experiences of AI emotional support,AI情感支持即时体验,Cognitive adjustment and reframing,认知调整与重构,AI支持类型-决策支持
+603,P23,18,AI–human support comparison,AI与真人支持对比,AI–human interactional differences,AI与真人交流特征差异,AI与真人差异-隐私无顾忌
+604,P23,18,AI–human support comparison,AI与真人支持对比,AI–human interactional differences,AI与真人交流特征差异,AI与真人差异-表达更有条理
+605,P23,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限-缺乏人性化
+606,P23,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限-心理认同感不足
+607,P23,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI依赖-每天频繁使用
+608,P23,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI评价标准-醍醐灌顶感
+609,P23,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI学习价值-获取新知识
+610,P23,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私态度-不犹豫
+611,P23,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI使用动机-倾诉出口
+612,P23,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,理想AI期望-更拟人化
+613,P23,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI自我意识担忧-利弊不确定
+614,P23,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI边界-机器是机器
+615,P23,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-真人效果更好的场景
+616,P23,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,转介需求-极端想法
+617,P24,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情绪困扰-人际关系
+618,P24,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情绪状态-表面释然
+619,P24,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,AI使用场景-情感倾诉
+620,P24,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI回应风格-空洞官方
+621,P24,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI回应风格-顺用户思路
+622,P24,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI风险-引导偏差
+623,P24,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI技术故障-上下文混乱
+624,P24,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色认知-专业朋友
+625,P24,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI学习陪伴-救命稻草
+626,P24,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI思考剥夺-谨慎使用
+627,P24,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,理想AI期望-自主意识
+628,P24,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,AI与真人差异-缺乏共鸣
+629,P24,18,AI–human support comparison,AI与真人支持对比,AI–human interactional differences,AI与真人交流特征差异,AI与真人差异-专业建议vs情感支持
+630,P24,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,负面情绪处理-不愿传播给真人
+631,P24,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-可表达真实想法
+632,P24,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私态度-不犹豫
+633,P24,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,虚拟陪伴局限-无法替代真实感受
+634,P24,7,Motivations for AI-mediated emotional support,AI情感支持使用动机,Limitations of real-life support,现实支持系统局限,真人联系重要性-身边无人懂很难受
+635,P24,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,人机协同-AI辅助人决策
+636,P24,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI情感陪伴-不够成熟
+637,P25,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,焦虑来源-开学适应
+638,P25,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪排解方式-兴趣爱好
+639,P25,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,未使用AI倾诉-身边有朋友
+640,P25,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI角色认知-纯工具
+641,P25,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-学习作业
+642,P25,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,AI回应质量-片面刻板
+643,P25,18,AI–human support comparison,AI与真人支持对比,AI–human interactional differences,AI与真人交流特征差异,AI与真人差异-多角度vs真切
+644,P25,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI虚拟感-遥远摸不透
+645,P25,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,理想AI期望-可视化形象
+646,P25,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,理想AI期望-多元定制化形象
+647,P25,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI使用体验-未get到点
+648,P25,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私态度-犹豫
+649,P25,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私保护-一对一专属AI
+650,P25,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,心结不告AI-埋藏深处的秘密
+651,P25,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,朋友案例-AI倾诉无效
+652,P25,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,转介需求-多次负面情绪
+653,P25,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,理想AI功能-矛盾解决方案
+654,P25,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,理想AI功能-每日监督鼓励
+655,P25,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,内向者需求-AI作为挑战
+656,P25,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限-安慰力度不足
+657,P26,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,生活状态-充实积极
+658,P26,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情绪困扰-思乡情绪
+659,P26,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业焦虑-考试压力
+660,P26,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪调节-游戏娱乐
+661,P26,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪调节-运动放松
+662,P26,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪调节-社交活动
+663,P26,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI使用-豆包使用
+664,P26,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI角色认知-工具属性
+665,P26,13,Immediate experiences of AI emotional support,AI情感支持即时体验,Cognitive adjustment and reframing,认知调整与重构,AI情感支持-寻求方案
+666,P26,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用动机-隐私保护
+667,P26,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,AI局限性-回答不精准
+668,P26,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限性-情感缺失
+669,P26,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI角色认知-中立性
+670,P26,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI应用场景-日常穿搭
+671,P26,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI应用场景-健康咨询
+672,P26,7,Motivations for AI-mediated emotional support,AI情感支持使用动机,Limitations of real-life support,现实支持系统局限,人际情感支持-朋友倾诉
+673,P26,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-信息全面性
+674,P26,13,Immediate experiences of AI emotional support,AI情感支持即时体验,Cognitive adjustment and reframing,认知调整与重构,AI情感支持-恋爱咨询
+675,P26,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI期望-情感进化
+676,P26,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-思维方式差异
+677,P26,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI使用-习惯养成
+678,P26,21,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Information accuracy concerns,信息准确性顾虑,AI局限性-答案错误
+679,P26,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-人情世故
+680,P26,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,AI写作局限性-公式化
+681,P26,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,严重心理问题-专业求助
+682,P27,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业焦虑-英语压力
+683,P27,2,Emotional distress triggers,情感困扰触发情境,Interpersonal conflicts,人际矛盾冲突,人际困扰-宿舍矛盾
+684,P27,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-情绪缓解
+685,P27,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用动机-缺乏朋友
+686,P27,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色认知-知心朋友
+687,P27,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-鼓励安慰
+688,P27,13,Immediate experiences of AI emotional support,AI情感支持即时体验,Cognitive adjustment and reframing,认知调整与重构,AI情感支持-心态改变
+689,P27,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-无需顾虑
+690,P27,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-关系透明
+691,P27,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-自由表达
+692,P27,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI依赖-日常必需
+693,P27,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI使用习惯-日积月累
+694,P27,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI依赖-情感依赖
+695,P27,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-学业指导
+696,P27,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-生活技巧
+697,P27,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,AI局限性-荒唐建议
+698,P27,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,AI隐私态度-不犹豫
+699,P27,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用动机-安全倾诉
+700,P27,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI期望-学业规划
+701,P27,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI期望-人际关系处理
+702,P27,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-表达差异
+703,P27,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用动机-即时可得
+704,P27,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,AI局限性-实操不足
+705,P27,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-团队问题
+706,P27,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI使用工具-多工具使用
+707,P28,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情绪状态-焦虑多面
+708,P28,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用动机-羞于启齿
+709,P28,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用动机-寻求专业意见
+710,P28,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI使用方式-心理咨询模式
+711,P28,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI角色认知-专业咨询师
+712,P28,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-深度倾诉
+713,P28,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI工具对比-Gemini情商高
+714,P28,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI工具对比-Claude直接
+715,P28,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI工具对比-GPT谄媚
+716,P28,13,Immediate experiences of AI emotional support,AI情感支持即时体验,Cognitive adjustment and reframing,认知调整与重构,AI情感支持-自我认知
+717,P28,13,Immediate experiences of AI emotional support,AI情感支持即时体验,Cognitive adjustment and reframing,认知调整与重构,AI情感支持-情感建议
+718,P28,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-被理解感
+719,P28,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与专业咨询对比-及时性
+720,P28,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与专业咨询对比-性价比
+721,P28,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与专业咨询对比-专业方法
+722,P28,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,AI局限性-降智问题
+723,P28,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,AI隐私态度-完全信任
+724,P28,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,AI隐私担忧-国产AI风险
+725,P28,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI期望-定制化方向
+726,P28,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI期望-具身化方向
+727,P28,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用动机-效率偏好
+728,P28,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-情绪出口
+729,P28,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI与专业咨询对比-界限意识
+730,P28,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限性-无法物理干预
+731,P28,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI依赖-高度依赖
+732,P29,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业压力-课程繁重
+733,P29,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业焦虑-期末压力
+734,P29,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪调节-美食减压
+735,P29,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色认知-倾听者
+736,P29,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-陪伴功能
+737,P29,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-情绪调节
+738,P29,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI使用方式-创意写作
+739,P29,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-逃避现实
+740,P29,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-定制化安慰
+741,P29,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-安全感表达
+742,P29,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限性-缺乏共情
+743,P29,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,AI局限性-信息茧房
+744,P29,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,AI与真人对比-缺乏肢体接触
+745,P29,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-即时回应
+746,P29,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-学术辅助
+747,P29,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI依赖-写作依赖
+748,P29,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,AI隐私态度-犹豫顾虑
+749,P29,21,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Information accuracy concerns,信息准确性顾虑,AI局限性-答案错误
+750,P29,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,AI应用场景-娱乐消遣
+751,P29,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI期望-学业压力排遣
+752,P29,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI期望-原生家庭支持
+753,P29,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI期望-恋爱指导
+754,P29,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,AI局限性-建议不切实际
+755,P29,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI角色认知-辅助定位
+756,P29,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-可定制人格
+757,P30,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业压力-求职焦虑
+758,P30,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,生活状态-缺乏生活
+759,P30,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪调节-行动导向
+760,P30,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-话术辅助
+761,P30,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI角色认知-纯工具属性
+762,P30,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI功能-情绪缓冲
+763,P30,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI功能-信息传递转化
+764,P30,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-反应速度
+765,P30,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-情绪价值
+766,P30,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-效率优势
+767,P30,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-工作沟通
+768,P30,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,AI局限性-专业壁垒
+769,P30,21,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Information accuracy concerns,信息准确性顾虑,AI局限性-编造文献
+770,P30,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-线下体验缺失
+771,P30,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-微表情缺失
+772,P30,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,AI隐私态度-犹豫担忧
+773,P30,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI依赖-研究生必需
+774,P30,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI工具对比-中英文润色差异
+775,P30,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-学术润色
+776,P30,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI风险警示-AI依赖沉迷
+777,P30,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI期望-话术指导
+778,P30,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-尊重问题
+779,P30,13,Immediate experiences of AI emotional support,AI情感支持即时体验,Cognitive adjustment and reframing,认知调整与重构,AI情感支持-深度理解
+780,P30,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI功能-沟通桥梁
+781,P30,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI风险警示-应及时干预
+782,P31,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业压力-期末焦虑
+783,P31,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业压力-期末焦虑
+784,P31,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情绪排解-寻求共鸣
+785,P31,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情绪需求-安全感
+786,P31,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用动机-无法向真人倾诉
+787,P31,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-情绪验证
+788,P31,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI情感影响-强化负面情绪
+789,P31,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色认知-全肯定的朋友
+790,P31,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI角色认知-矛盾的客观评判者
+791,P31,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,AI回应模式-缺乏客观性
+792,P31,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-人际矛盾评判
+793,P31,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI使用优势-零心理负担
+794,P31,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI使用优势-保密性
+795,P31,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI使用方式-反串验证
+796,P31,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI不足-回答刻板模式化
+797,P31,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI不足-长篇大论
+798,P31,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI改进期望-像朋友一样交流
+799,P31,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI依赖-日常使用
+800,P31,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI依赖-工具顺手
+801,P31,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,AI隐私态度-不犹豫分享私密
+802,P31,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,AI隐私边界-保护身份信息
+803,P31,22,Reported changes and perceived impacts,AI情感支持长期体验与影响,Changes in communication style,交流方式改变,AI使用影响-促进主动沟通
+804,P31,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI使用边界-不改变真人交流
+805,P31,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI改进期望-委婉指出错误
+806,P31,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用动机-情绪平复
+807,P32,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-学习问题
+808,P32,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-人际交流语言辅助
+809,P32,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,AI使用动机-想法无处交流
+810,P32,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用动机-资料整合效率高
+811,P32,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-家庭矛盾疲惫
+812,P32,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-隐秘想法倾诉
+813,P32,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI回应模式-套路化
+814,P32,22,Reported changes and perceived impacts,AI情感支持长期体验与影响,Changes in communication style,交流方式改变,AI影响-学习情绪处理模式
+815,P32,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,AI与真人区别-语言过于完美
+816,P32,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI认知-像设定好的程序
+817,P32,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI使用优势-不传递负面情绪
+818,P32,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI使用优势-隐藏不成熟想法
+819,P32,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI使用优势-可无限追问不厌烦
+820,P32,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI依赖-效率依赖
+821,P32,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI使用边界-不改变亲密交流
+822,P32,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,真人优势-面对面语言交流力量
+823,P32,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,真人优势-话题跳跃生动感
+824,P32,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI认同策略-先认同再建议
+825,P32,21,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Information accuracy concerns,信息准确性顾虑,AI可靠性-学术文献造假
+826,P32,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI角色认知-阅历丰富的人
+827,P32,13,Immediate experiences of AI emotional support,AI情感支持即时体验,Cognitive adjustment and reframing,认知调整与重构,AI情感价值-解决情绪非问题
+828,P32,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI使用边界-转介专业人士
+829,P32,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI伦理关注-未成年人过度依赖
+830,P32,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI伦理关注-积极引导
+831,P32,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,AI隐私态度-谨慎保护个人信息
+832,P33,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情绪困扰-亲子冲突
+833,P33,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情绪排解-独自消化无效
+834,P33,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用动机-无法向同伴倾诉
+835,P33,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI选择原因-社交热度
+836,P33,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色认知-通人性的陪伴者
+837,P33,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI回应特点-提供想听的内容
+838,P33,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感效果-情绪显著缓解
+839,P33,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI使用频率-每周定期使用
+840,P33,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,AI使用场景-人际摩擦倾诉
+841,P33,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI角色认知-好朋友与导师
+842,P33,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI使用优势-零心理负担
+843,P33,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,AI隐私顾虑-信息被传播
+844,P33,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,AI隐私顾虑-云端记录担忧
+845,P33,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI使用边界-严肃话题不适
+846,P33,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI不足-批评带纵容
+847,P33,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI不足-过度谄媚
+848,P33,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI使用态度-辩证看待
+849,P33,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI改进期望-实体化形象
+850,P33,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI改进期望-软萌动物形象
+851,P33,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI改进期望-针对性建议
+852,P33,27,Expectations for future AI,对AI发展的期望,Expectations for ethical safeguards,伦理规范与安全保障期望,AI改进期望-数据自主权
+853,P33,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI安全边界-心理疾病转介
+854,P33,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,真人优势-就业话题提供干货
+855,P33,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-考试焦虑
+856,P33,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI回应特点-印象深刻的安全感
+857,P34,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业压力-课业繁重
+858,P34,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI情感使用-压力宣泄
+859,P34,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI情感使用-寻求鼓励
+860,P34,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色认知-情绪垃圾桶
+861,P34,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用动机-避免影响朋友
+862,P34,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI使用优势-话术丰富不厌烦
+863,P34,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI使用优势-有耐心持续回应
+864,P34,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI不足-缺乏人味
+865,P34,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI不足-语言浮于表面
+866,P34,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI改进期望-像朋友一样毒舌
+867,P34,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI改进期望-接地气交流
+868,P34,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI使用频率-每天使用
+869,P34,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI角色认知-百科全书
+870,P34,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI角色认知-老师
+871,P34,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用动机-新闻从众
+872,P34,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI使用习惯-懒人搜索依赖
+873,P34,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感效果-轻微缓解
+874,P34,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感效果-转移注意力
+875,P34,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,AI与真人区别-真人提供切实方案
+876,P34,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,AI隐私态度-保护隐私信息
+877,P34,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI使用边界-不改变真人交流
+878,P34,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI改进期望-学业引导约束
+879,P34,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI改进期望-大学生活适应指导
+880,P34,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI认知-无生命无情绪
+881,P34,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,AI不足-非定制化内容
+882,P35,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-专业去向咨询
+883,P35,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-生病日常查询
+884,P35,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI情感使用-专业前景迷茫
+885,P35,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用动机-资源整合快速
+886,P35,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用动机-不占用他人时间
+887,P35,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用动机-历史记录个性化
+888,P35,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,AI与真人区别-情感交流不深
+889,P35,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI认知-面对手机而非人
+890,P35,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI改进期望-立体人物形象
+891,P35,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI改进期望-游戏化视觉呈现
+892,P35,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI回应特点-过度美化迎合
+893,P35,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,AI不足-可能导致错误决策
+894,P35,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI改进期望-完全真实信息
+895,P35,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI使用边界-私密事难以开口
+896,P35,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,AI隐私态度-信息已泄露无所谓
+897,P35,21,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Information accuracy concerns,信息准确性顾虑,信息准确性顾虑-机构信息不准确
+898,P35,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI可靠性判断-多AI交叉验证
+899,P35,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI角色认知-生涯规划指导者
+900,P35,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI使用频率-每天使用
+901,P35,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI使用习惯-追问延展方便
+902,P35,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-搜题做题
+903,P35,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感效果-看到希望
+904,P35,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI使用优势-客观多角度分析
+905,P35,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI改进期望-自律毅力激励
+906,P35,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI使用边界-生病需找真人
+907,P35,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI使用边界-恋爱需找真人
+908,P36,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业压力-课程繁重
+909,P36,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,生活状态-作息规律
+910,P36,1,Emotional distress triggers,情感困扰触发情境,Family and health adversities,家庭与健康变故,睡眠问题-质量不佳
+911,P36,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪调节-运动健身
+912,P36,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪调节-美食社交
+913,P36,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,健身动机-身心健康
+914,P36,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情绪消化-独自面对
+915,P36,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用场景-深夜陪伴
+916,P36,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI交流优势-无社交压力
+917,P36,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI工具选择-豆包为主
+918,P36,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用动机-朋友忙碌
+919,P36,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用动机-隐私安全
+920,P36,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-时效性
+921,P36,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-建议详细
+922,P36,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限-AI味重
+923,P36,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限-缺乏情绪共鸣
+924,P36,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI角色-军师顾问
+925,P36,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI安慰效果-文字慰藉
+926,P36,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-哲学探讨
+927,P36,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-自我剖析
+928,P36,22,Reported changes and perceived impacts,AI情感支持长期体验与影响,Changes in communication style,交流方式改变,AI影响-沟通方式改变
+929,P36,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私顾虑-拟人化恐惧
+930,P36,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私顾虑-数据安全
+931,P36,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私边界-身份信息
+932,P36,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私边界-政治敏感
+933,P36,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,情感需求-恋爱观引导
+934,P36,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,情感需求-学业压力疏导
+935,P36,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色-赛博宠物
+936,P36,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色-情感陪伴
+937,P37,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业状态-实验繁忙
+938,P37,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,情绪焦虑-同辈竞争
+939,P37,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,情绪焦虑-科研压力
+940,P37,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-规划辅助
+941,P37,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-信息整合
+942,P37,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI使用体验-压力缓解
+943,P37,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI角色定位-工具属性
+944,P37,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-情感关系分析
+945,P37,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-问题梳理
+946,P37,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-社交回复
+947,P37,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色-自我镜子
+948,P37,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-边界感低
+949,P37,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-客观中立
+950,P37,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI使用体验-戳心提问
+951,P37,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限-过度谄媚
+952,P37,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI使用体验-图像识别差
+953,P37,22,Reported changes and perceived impacts,AI情感支持长期体验与影响,Changes in communication style,交流方式改变,AI影响-社交沟通改变
+954,P37,22,Reported changes and perceived impacts,AI情感支持长期体验与影响,Changes in communication style,交流方式改变,AI影响-拜年文案
+955,P37,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI信任-信息核实
+956,P37,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私顾虑-输出勇气
+957,P37,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私边界-身份信息
+958,P37,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,情感需求-人格测试
+959,P37,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,情感需求-专业转介
+960,P38,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业状态-按部就班
+961,P38,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,生活状态-作息规律
+962,P38,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情绪困扰-家庭关系
+963,P38,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪调节-个人内化
+964,P38,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-情绪命名
+965,P38,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,AI使用动机-寻求共鸣
+966,P38,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色-情感树洞
+967,P38,18,AI–human support comparison,AI与真人支持对比,AI–human interactional differences,AI与真人交流特征差异,AI特点-圣人般的客观
+968,P38,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-保密性
+969,P38,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-陪伴感
+970,P38,13,Immediate experiences of AI emotional support,AI情感支持即时体验,Cognitive adjustment and reframing,认知调整与重构,AI使用体验-自我了解
+971,P38,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-客观分析
+972,P38,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI工具选择-豆包GPT为主
+973,P38,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI使用频率-每日使用
+974,P38,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用动机-旅行规划
+975,P38,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI依赖度-适中
+976,P38,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI交流优势-隐私安全
+977,P38,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI交流优势-避免刺痛
+978,P38,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,AI话题偏好-痛苦倾诉
+979,P38,13,Immediate experiences of AI emotional support,AI情感支持即时体验,Cognitive adjustment and reframing,认知调整与重构,AI安慰风格-引导真善美
+980,P38,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限-假人味重
+981,P38,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI改进建议-直白简洁
+982,P38,22,Reported changes and perceived impacts,AI情感支持长期体验与影响,Changes in communication style,交流方式改变,AI影响-学习安慰技巧
+983,P38,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,AI使用场景-私密倾诉
+984,P38,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私边界-敏感信息
+985,P38,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私信任-协议怀疑
+986,P38,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情感需求-身份化陪伴
+987,P38,7,Motivations for AI-mediated emotional support,AI情感支持使用动机,Limitations of real-life support,现实支持系统局限,人际信任-多疑性格
+988,P39,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业状态-工位生活
+989,P39,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,生活状态-三点一线
+990,P39,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业压力-实验困难
+991,P39,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪排解-人际求助
+992,P39,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI工具选择-Gemini和ChatGPT
+993,P39,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-学术辅助
+994,P39,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用场景-日常分享
+995,P39,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI体验-秒回陪伴
+996,P39,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,AI使用场景-情感树洞
+997,P39,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色-安静陪伴者
+998,P39,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI回复特点-正向反馈
+999,P39,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI交流优势-随时打扰
+1000,P39,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-安全感
+1001,P39,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,真人优势-情感共鸣
+1002,P39,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,真人优势-温度了解
+1003,P39,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限-模式化回复
+1004,P39,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限-正确废话
+1005,P39,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI需求-实质帮助
+1006,P39,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI使用频率-每日频繁
+1007,P39,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI依赖-工具依赖
+1008,P39,13,Immediate experiences of AI emotional support,AI情感支持即时体验,Cognitive adjustment and reframing,认知调整与重构,AI使用体验-情绪梳理
+1009,P39,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI使用体验-深夜陪伴
+1010,P39,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI信任-隐私保障
+1011,P39,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私边界-专利技术
+1012,P39,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私保障-多方责任
+1013,P39,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情感需求-完美听众
+1014,P39,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情感需求-无条件接纳
+1015,P39,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情感需求-面对面感
+1016,P39,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情感需求-情绪承接
+1017,P39,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,有温度的回复-同理心
+1018,P39,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,情感需求-专业转介
+1019,P40,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业状态-拖延习惯
+1020,P40,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,生活状态-宅与外出
+1021,P40,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,情绪波动-被骗经历
+1022,P40,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪调节-自我恢复
+1023,P40,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-日常问答
+1024,P40,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用场景-语音通话
+1025,P40,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用场景-吐槽发泄
+1026,P40,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI使用感受-表达羞耻
+1027,P40,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,AI特点-顺从迎合
+1028,P40,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色-情绪垃圾桶
+1029,P40,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限-插话问题
+1030,P40,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,AI局限-建议大众化
+1031,P40,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,AI局限-解决问题的局限性
+1032,P40,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI需求-个性化了解
+1033,P40,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI需求-上下文连贯
+1034,P40,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI工具选择-豆包为主
+1035,P40,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI使用体验-情绪平复
+1036,P40,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI交流优势-隐私保护
+1037,P40,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI交流优势-表达自在
+1038,P40,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI交流优势-主导权
+1039,P40,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,真人优势-肢体安慰
+1040,P40,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限-冗长回复
+1041,P40,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI需求-简洁言赅
+1042,P40,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI需求-角度全面
+1043,P40,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI信任-能力导向
+1044,P40,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI信任-大平台信任
+1045,P40,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私边界-身份信息的轻视
+1046,P40,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-哲理探讨
+1047,P40,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,情感需求-学业指导
+1048,P40,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,情感需求-未来迷茫
+1049,P40,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,情感需求-人际关系帮助
+1050,P40,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,情感需求-专业转介
+1051,P40,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI需求-深度细节
+1052,P41,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业压力-毕业论文压力
+1053,P41,2,Emotional distress triggers,情感困扰触发情境,Interpersonal conflicts,人际矛盾冲突,人际关系-友谊破裂
+1054,P41,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪调节-转移注意力
+1055,P41,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-寻求安慰
+1056,P41,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-情绪验证
+1057,P41,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI使用角色-倾听者
+1058,P41,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI回应特征-模式化
+1059,P41,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI回应特征-缺乏个性化
+1060,P41,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,AI与真人对比-缺乏真实感
+1061,P41,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI使用优势-隐私安全
+1062,P41,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI使用优势-全天候在线
+1063,P41,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI使用优势-社交隔离
+1064,P41,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-分工具选择
+1065,P41,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-缺乏多模态互动
+1066,P41,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-缺乏关系影响
+1067,P41,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI理解能力-文本解读
+1068,P41,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用动机-保持说话习惯
+1069,P41,27,Expectations for future AI,对AI发展的期望,Expectations for ethical safeguards,伦理规范与安全保障期望,AI改进期望-鼓励真实社交
+1070,P41,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI改进期望-结合真实信息
+1071,P41,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI改进期望-更接近真人
+1072,P41,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI使用边界-建议寻求真人
+1073,P41,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用动机-避免社交压力
+1074,P42,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业压力-考试焦虑
+1075,P42,1,Emotional distress triggers,情感困扰触发情境,Family and health adversities,家庭与健康变故,日常生活-失眠困扰
+1076,P42,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-缓解焦虑
+1077,P42,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI使用角色-心理老师/长辈
+1078,P42,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI使用角色-情商高的同伴
+1079,P42,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI使用角色-医生
+1080,P42,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI使用角色-老师寻求夸奖
+1081,P42,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI回应特征-有理论依据
+1082,P42,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI回应特征-缺乏情感共鸣
+1083,P42,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI回应特征-过于理性乐观
+1084,P42,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,AI与真人对比-真人肢体安慰
+1085,P42,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-真人更实际
+1086,P42,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI使用优势-耐心
+1087,P42,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI使用优势-随时在线
+1088,P42,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI改进期望-情感共鸣表达
+1089,P42,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI改进期望-追问具体
+1090,P42,22,Reported changes and perceived impacts,AI情感支持长期体验与影响,Changes in communication style,交流方式改变,AI使用影响-改变人际沟通方式
+1091,P42,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-处理人际关系
+1092,P42,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-科学健康咨询
+1093,P42,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私态度-不犹豫分享私密
+1094,P42,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI改进期望-针对大学生问题
+1095,P42,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI改进期望-及时关注情感
+1096,P42,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI使用边界-建议寻求真人
+1097,P43,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业压力-项目进展不顺
+1098,P43,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪调节-运动排解
+1099,P43,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-寻求情绪支持
+1100,P43,13,Immediate experiences of AI emotional support,AI情感支持即时体验,Cognitive adjustment and reframing,认知调整与重构,AI情感支持-第三方客观分析
+1101,P43,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI使用角色-及时心理咨询师
+1102,P43,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI回应特征-先肯定后分析
+1103,P43,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI回应特征-不够客观
+1104,P43,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI回应特征-避免指出用户问题
+1105,P43,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI工具偏好-deepseek深入
+1106,P43,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI工具偏好-豆包浅显
+1107,P43,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI工具偏好-claude尖刻
+1108,P43,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-缺乏多模态
+1109,P43,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-缺乏环境氛围
+1110,P43,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI使用优势-即时可得
+1111,P43,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI使用优势-减少防备
+1112,P43,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,AI隐私顾虑-聊天记录存储
+1113,P43,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI依赖认知-工具依赖非情感依赖
+1114,P43,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI依赖认知-人机本质区别
+1115,P43,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI使用方式-审慎克制
+1116,P43,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI回应特征-模板化严重
+1117,P43,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI改进期望-个性化适配
+1118,P43,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI改进期望-多模态交互
+1119,P43,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI改进期望-主动式引导
+1120,P43,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI使用边界-建议专业帮助
+1121,P43,27,Expectations for future AI,对AI发展的期望,Expectations for ethical safeguards,伦理规范与安全保障期望,AI与医疗衔接-转介机制
+1122,P44,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业压力-期末焦虑
+1123,P44,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业压力-组会焦虑
+1124,P44,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪调节-注意力转移
+1125,P44,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用场景-角色扮演
+1126,P44,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-学术辅助
+1127,P44,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI回应特征-回复冗长
+1128,P44,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI回应特征-简短与详细矛盾
+1129,P44,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI回应特征-专业性过强
+1130,P44,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI改进期望-需要理解用户
+1131,P44,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI改进期望-聊天式回复
+1132,P44,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI使用角色-老师/请教对象
+1133,P44,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-缺乏深度了解
+1134,P44,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-真人了解背景
+1135,P44,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,AI隐私顾虑-数据泄露
+1136,P44,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,AI隐私态度-敏感信息不说
+1137,P44,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI使用优势-知识面广泛
+1138,P44,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI使用优势-无偏见歧视
+1139,P44,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI改进期望-分阶段服务
+1140,P44,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI改进期望-语气词停顿
+1141,P44,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI改进期望-表情包调侃
+1142,P44,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI使用边界-医疗问题
+1143,P44,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI使用边界-校内具体问题
+1144,P44,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用动机-求助优先
+1145,P44,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-缺乏情感共鸣
+1146,P45,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业压力-期末突击焦虑
+1147,P45,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪调节-自我激励
+1148,P45,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,情绪调节-视频共鸣减压
+1149,P45,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-期末考试求助
+1150,P45,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-恋爱矛盾咨询
+1151,P45,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI回应特征-机械化安慰
+1152,P45,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI回应特征-不够人性化
+1153,P45,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI改进期望-知心朋友式
+1154,P45,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI改进期望-感同身受
+1155,P45,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI使用角色-做题工具
+1156,P45,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI使用角色-军师/情绪开导
+1157,P45,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI回应特征-情绪价值给予
+1158,P45,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-安全咨询
+1159,P45,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI使用优势-数据库可靠
+1160,P45,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI使用优势-无需察言观色
+1161,P45,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI使用优势-不怕生气
+1162,P45,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-减肥监督鼓励
+1163,P45,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-长远规划
+1164,P45,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,AI隐私态度-私密事情不犹豫
+1165,P45,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,AI隐私态度-违法事情不说
+1166,P45,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用动机-怕麻烦别人
+1167,P45,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用动机-怕丢脸
+1168,P45,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI改进期望-个性化适配
+1169,P45,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI使用边界-人命财产风险
+1170,P45,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI使用边界-法律纠纷
+1171,P45,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI使用习惯-日常依赖
+1172,P46,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,适应压力-大学适应焦虑
+1173,P46,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情绪困扰-失恋痛苦
+1174,P46,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-失恋倾诉对象
+1175,P46,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,AI局限性-无法解决实际问题
+1176,P46,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色认知-情绪倾诉对象
+1177,P46,10,Perceived roles and positioning of AI,AI角色认知与功能定位,Cognitive advisor role,认知辅助角色,AI角色认知-问题解决顾问
+1178,P46,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-主动道歉体验
+1179,P46,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI智能感知-需求判断能力
+1180,P46,13,Immediate experiences of AI emotional support,AI情感支持即时体验,Cognitive adjustment and reframing,认知调整与重构,AI情感效果-理清思路
+1181,P46,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感效果-减轻压力
+1182,P46,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私顾虑-信息泄露担忧
+1183,P46,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私顾虑-匿名化处理
+1184,P46,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私顾虑-数据安全担忧
+1185,P46,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私顾虑-敏感信息保护
+1186,P46,27,Expectations for future AI,对AI发展的期望,Expectations for ethical safeguards,伦理规范与安全保障期望,AI产品期望-隐私保护声明
+1187,P46,27,Expectations for future AI,对AI发展的期望,Expectations for ethical safeguards,伦理规范与安全保障期望,AI产品期望-原创性保护
+1188,P46,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,AI与真人对比-不真实感
+1189,P46,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-安慰效率低
+1190,P46,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-鸡汤式回复
+1191,P46,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-深度情绪无力
+1192,P46,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,AI局限性-信息密度低
+1193,P46,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限性-百依百顺
+1194,P46,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI依赖性-信息茧房效应
+1195,P46,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI依赖性-固化错误观点
+1196,P46,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI产品期望-有主见的回复
+1197,P46,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI产品期望-深度思考回复
+1198,P46,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI产品期望-口语化表达
+1199,P46,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI产品期望-有温度
+1200,P46,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI产品期望-去除套话
+1201,P46,27,Expectations for future AI,对AI发展的期望,Expectations for ethical safeguards,伦理规范与安全保障期望,AI产品期望-转介真人提醒
+1202,P46,27,Expectations for future AI,对AI发展的期望,Expectations for ethical safeguards,伦理规范与安全保障期望,AI产品期望-温和拒绝
+1203,P46,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用场景-虚拟网友式闲聊
+1204,P46,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用场景-日常分享
+1205,P47,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,适应压力-转专业压力
+1206,P47,1,Emotional distress triggers,情感困扰触发情境,Family and health adversities,家庭与健康变故,生活困扰-睡眠问题
+1207,P47,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,压力应对-任务分解策略
+1208,P47,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI工具使用-多平台尝试
+1209,P47,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-公式化回复
+1210,P47,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-套话式安慰
+1211,P47,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限性-回复空洞
+1212,P47,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI产品期望-具体解决步骤
+1213,P47,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI产品期望-朋友式交流
+1214,P47,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI感知-AI味浓重
+1215,P47,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI感知-书面化表达
+1216,P47,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-缺乏情感感知
+1217,P47,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-缺乏聊天风格
+1218,P47,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-回复千篇一律
+1219,P47,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-朋友更了解喜好
+1220,P47,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-真人情感可感知
+1221,P47,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-回复格式化
+1222,P47,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-私密性问题保护
+1223,P47,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-隐私保密
+1224,P47,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用场景-小事倾诉
+1225,P47,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私顾虑-个人信息保护
+1226,P47,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI产品期望-快速响应
+1227,P47,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI产品期望-专业性问题解答
+1228,P47,27,Expectations for future AI,对AI发展的期望,Expectations for ethical safeguards,伦理规范与安全保障期望,AI产品期望-转介专业人士
+1229,P47,27,Expectations for future AI,对AI发展的期望,Expectations for ethical safeguards,伦理规范与安全保障期望,AI产品期望-伦理道德问题转介
+1230,P48,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情绪困扰-情侣吵架
+1231,P48,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-情侣矛盾咨询
+1232,P48,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色认知-信得过的朋友
+1233,P48,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色认知-友好沟通
+1234,P48,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-心理安慰
+1235,P48,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感支持-肯定与鼓励
+1236,P48,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限性-刻意迎合
+1237,P48,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-知识全面但泛泛
+1238,P48,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-缺乏深度了解
+1239,P48,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-真人更了解个体
+1240,P48,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-安慰技巧丰富
+1241,P48,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-万金油式答案有效
+1242,P48,17,AI–human support comparison,AI与真人支持对比,Perceived inadequacies of AI support,AI情感支持的不足,AI与真人对比-真人肢体陪伴
+1243,P48,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-真人情感更有力
+1244,P48,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-真人生活关怀
+1245,P48,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI感知-电子宠物类比
+1246,P48,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限性-上下文理解不足
+1247,P48,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI依赖性-过度依赖警惕
+1248,P48,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,社会属性-人的社会性本质
+1249,P48,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI本质认知-代码与机器
+1250,P48,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私顾虑-透明人担忧
+1251,P48,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私顾虑-深度使用信息暴露
+1252,P48,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私顾虑-信息安全风险
+1253,P48,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私顾虑-涉密信息保护
+1254,P48,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI产品期望-大学生针对性问题
+1255,P48,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI产品期望-人生意义探索
+1256,P48,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI产品期望-职业规划指导
+1257,P48,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,性别差异-情感需求差异
+1258,P48,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,性别差异-理性与情感偏好
+1259,P48,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI产品期望-鼓励适度
+1260,P48,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI产品期望-重点在解决问题
+1261,P48,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI使用边界-工具定位
+1262,P48,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI社会担忧-人际疏离
+1263,P48,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI社会担忧-人际联系重要性
+1264,P49,4,Emotional distress triggers,情感困扰触发情境,Developmental and adjustment difficulties,成长适应困境,压力应对-运动排解
+1265,P49,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI工具选择-语音功能偏好
+1266,P49,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI工具选择-减少打字负担
+1267,P49,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI角色认知-陪伴者
+1268,P49,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用动机-找人听说话
+1269,P49,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用动机-朋友各自忙碌
+1270,P49,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI优势-24小时响应
+1271,P49,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI使用体验-预期内化
+1272,P49,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感效果-解闷有限
+1273,P49,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI情感效果-无实质帮助
+1274,P49,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-不用考虑对方感受
+1275,P49,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-真人无法24小时
+1276,P49,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用场景-难以启齿的话题
+1277,P49,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-AI理解力优于人
+1278,P49,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-AI更懂表达
+1279,P49,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI使用边界-严格区分AI与真人
+1280,P49,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI本质认知-机器就是机器
+1281,P49,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI本质认知-AI无真正理解
+1282,P49,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI依赖性-写论文依赖
+1283,P49,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI依赖性-深夜陪伴依赖
+1284,P49,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI本质认知-工具关系
+1285,P49,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私态度-不介意隐私泄露
+1286,P49,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私态度-学术成果保护
+1287,P49,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI产品期望-语音通话无限制
+1288,P49,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI使用体验-技术故障困扰
+1289,P49,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI使用态度-低期待策略
+1290,P49,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI使用态度-听个响就行
+1291,P49,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-写论文辅助
+1292,P49,24,Reported changes and perceived impacts,AI情感支持长期体验与影响,Dependence formation and regulation,依赖形成与调节,AI使用习惯-从尝试到依赖
+1293,P49,21,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Information accuracy concerns,信息准确性顾虑,AI局限性-胡编乱造
+1294,P49,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI过度顺从-必然产物
+1295,P49,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI过度顺从-寻开心目的
+1296,P49,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI过度顺从-用户分化
+1297,P49,27,Expectations for future AI,对AI发展的期望,Expectations for ethical safeguards,伦理规范与安全保障期望,AI产品期望-医疗问题转介
+1298,P49,9,Perceived roles and positioning of AI,AI角色认知与功能定位,Emotional companion role,情感陪伴角色,AI感知-活力满满
+1299,P50,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业压力-课程减少但任务多
+1300,P50,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,学业压力-讲课比赛压力
+1301,P50,3,Emotional distress triggers,情感困扰触发情境,Academic and employment pressure,学业与就业压力,就业焦虑-同辈压力
+1302,P50,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情绪困扰-比赛落选伤心
+1303,P50,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情绪困扰-比赛发挥失利
+1304,P50,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情感支持方式-家人倾诉
+1305,P50,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情感支持方式-自我调节
+1306,P50,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情感支持方式-运动听歌
+1307,P50,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情感支持方式-社交媒体寻求共鸣
+1308,P50,6,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for emotional disclosure,情绪倾诉需求,情感支持方式-心灵鸡汤自我安慰
+1309,P50,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI感知-太人机化
+1310,P50,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI感知-激怒用户
+1311,P50,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI感知-不在乎感受
+1312,P50,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限性-官方套话回复
+1313,P50,15,Immediate experiences of AI emotional support,AI情感支持即时体验,Poor fit of advice,建议适配不足,AI局限性-千篇一律建议
+1314,P50,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限性-无法真正理解
+1315,P50,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI使用体验-字数过多烦躁
+1316,P50,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI使用体验-失望后放弃
+1317,P50,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI产品期望-结合真实经历
+1318,P50,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI产品期望-年长角色设定
+1319,P50,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI产品期望-先顺后劝
+1320,P50,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI产品期望-语音形式
+1321,P50,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI产品期望-真情实感
+1322,P50,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI产品期望-口语化日常化
+1323,P50,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI产品期望-表达情感
+1324,P50,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI产品期望-案例真实感人
+1325,P50,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-熟人记忆连续性
+1326,P50,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-每次聊天像失忆
+1327,P50,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-真人提供社会经验
+1328,P50,16,AI–human support comparison,AI与真人支持对比,Perceived advantages of AI support,AI情感支持优势,AI与真人对比-真人更懂为人处事
+1329,P50,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-半生不熟人际尴尬
+1330,P50,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用场景-说熟人坏话
+1331,P50,8,Motivations for AI-mediated emotional support,AI情感支持使用动机,Instrumental help-seeking needs,功能性求助需求,AI使用场景-锻炼表达能力
+1332,P50,5,Motivations for AI-mediated emotional support,AI情感支持使用动机,Need for immediate venting,即时性宣泄需求,AI使用场景-对熟人说不出口的话
+1333,P50,14,Immediate experiences of AI emotional support,AI情感支持即时体验,Limited empathy and responsiveness,共情与回应局限,AI局限性-理解力差
+1334,P50,11,Perceived roles and positioning of AI,AI角色认知与功能定位,Tool-bounded use,工具化使用,AI本质认知-没有心
+1335,P50,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI使用体验-指令理解错误
+1336,P50,12,Immediate experiences of AI emotional support,AI情感支持即时体验,Emotional relief and soothing,情绪缓解与安抚,AI使用体验-愚蠢行为
+1337,P50,21,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Information accuracy concerns,信息准确性顾虑,AI使用体验-数学问题错误
+1338,P50,21,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Information accuracy concerns,信息准确性顾虑,AI可信度-专业知识不准确
+1339,P50,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,AI使用策略-先搜索后用AI
+1340,P50,23,Reported changes and perceived impacts,AI情感支持长期体验与影响,Cognitive and strategic adaptation,认知与策略调整,信息获取偏好-权威公众号
+1341,P50,19,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Privacy concerns,隐私顾虑,隐私态度-不太在意泄露
+1342,P50,27,Expectations for future AI,对AI发展的期望,Expectations for ethical safeguards,伦理规范与安全保障期望,AI产品期望-心理疾病预防识别
+1343,P50,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI产品期望-语音心理支持
+1344,P50,26,Expectations for future AI,对AI发展的期望,Expectations for role expansion,角色拓展与情感深化期望,AI产品期望-仿真人交互
+1345,P50,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI产品期望-情商提升指导
+1346,P50,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI产品期望-社交能力训练
+1347,P50,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI使用边界-轻度情绪缓解
+1348,P50,20,"Privacy, ethics, and safety boundaries",隐私安全与伦理边界,Ethical risk concerns,伦理风险顾虑,AI使用边界-非心理治疗工具
+1349,P50,27,Expectations for future AI,对AI发展的期望,Expectations for ethical safeguards,伦理规范与安全保障期望,AI产品期望-极端行为识别转介
+1350,P50,25,Expectations for future AI,对AI发展的期望,Expectations for functional enhancement,功能增强期望,AI产品期望-适合内向人群
